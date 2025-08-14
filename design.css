@@ -61,7 +61,7 @@ p, .python-steps{
 }
 
 body {
-  background: linear-gradient(270deg, rgb(42, 161, 209), rgb(139, 207, 230), rgb(194, 240, 255));
+  background: linear-gradient(270deg, rgb(76, 140, 196), rgb(142, 202, 227), rgb(206, 240, 255));
   background-size: 600% 600%;
   animation: bgMove 20s ease infinite;
 }
@@ -273,4 +273,5 @@ body.fade-out {
 .full-tab p {
   font-size: 16px; /* or 15px if you want it smaller */
   line-height: 1.6; /* optional, for readability */
+
 }
